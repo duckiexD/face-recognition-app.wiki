@@ -65,12 +65,13 @@ python face_recognition_app.py
 
 # 4. Структура проекта
 markdown
-/face-recognition-app
+``` `/face-recognition-app
 │── face_recognition_app.py  # Основной код
 │── known_faces/             # База фото (автосоздается)
 │── face_encodings.pkl       # Кодировки лиц
 │── .gitignore               # Игнорируемые файлы
 │── README.md                # Описание
+``` `
 # 5. Решение проблем
 -- Камера не работает
 - Проверьте подключение в других приложениях (например, Zoom).
