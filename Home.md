@@ -27,15 +27,21 @@
 - Клонируйте репозиторий:
 
 bash
+```
 git clone https://github.com/duckiexD/face-recognition-app.git
+```
 -- Установите зависимости:
 
 bash
+```
 pip install -r requirements.txt
+```
 -- Запустите приложение:
 
 bash
+```
 python face_recognition_app.py
+```
 # 3. Руководство пользователя
 - Интерфейс
 - Видеопоток — отображение камеры с детекцией лиц.
@@ -85,7 +91,9 @@ markdown
 - **Измените индекс камеры в коде:**
 
 python
+```
 self.video_capture = cv2.VideoCapture(0)  # 0, 1, 2...
+```
 -- Ошибка распознавания
 -- Убедитесь, что:
 
@@ -96,10 +104,15 @@ self.video_capture = cv2.VideoCapture(0)  # 0, 1, 2...
 - Настройте порог распознавания:
 
 python
+```
 if face_distances[best_match_index] < 0.6:  # 0.5-0.7
+```
 -- Проблемы с Git
 -- Если код не загружается на GitHub:
 
 bash
+```
 git pull origin main          # Синхронизируйте изменения
+
 git push -u origin main      # Повторная отправка
+```
