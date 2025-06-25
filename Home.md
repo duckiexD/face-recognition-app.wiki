@@ -108,6 +108,7 @@ python
 if face_distances[best_match_index] < 0.6:  # 0.5-0.7
 ```
 -- Проблемы с Git
+
 -- Если код не загружается на GitHub:
 
 bash
