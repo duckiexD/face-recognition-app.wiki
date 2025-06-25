@@ -67,6 +67,7 @@ python face_recognition_app.py
 markdown
 ``` `
 /face-recognition-app
+
 │── face_recognition_app.py  # Основной код
 
 │── known_faces/             # База фото (автосоздается)
