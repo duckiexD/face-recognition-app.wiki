@@ -68,9 +68,13 @@ markdown
 ``` `
 /face-recognition-app
 │── face_recognition_app.py  # Основной код
+
 │── known_faces/             # База фото (автосоздается)
+
 │── face_encodings.pkl       # Кодировки лиц
+
 │── .gitignore               # Игнорируемые файлы
+
 │── README.md                # Описание
 ``` `
 # 5. Решение проблем
