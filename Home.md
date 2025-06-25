@@ -23,20 +23,19 @@
 
 - Камера (встроенная или USB)
 
--- Шаги
 - Клонируйте репозиторий:
 
 bash
 ```
 git clone https://github.com/duckiexD/face-recognition-app.git
 ```
--- Установите зависимости:
+- Установите зависимости:
 
 bash
 ```
 pip install -r requirements.txt
 ```
--- Запустите приложение:
+- Запустите приложение:
 
 bash
 ```
