@@ -9,7 +9,7 @@
 
 -- Технологии:
 
--- Python 3.7+
+- Python 3.7+
 
 -- Библиотеки:
 - face_recognition,
