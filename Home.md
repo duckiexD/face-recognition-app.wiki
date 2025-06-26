@@ -17,7 +17,7 @@
 - Tkinter,
 - Pillow
 
-## 2. Установка
+## Установка
 -- Требования:
 - Windows/Linux/macOS
 
